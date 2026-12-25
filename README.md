@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hey, I'm CoralVector72
 
-<!--
-**CoralVector72/CoralVector72** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught programmer · Japanese, Hindi & a bit of Spanish
 
-Here are some ideas to get you started:
+I'm a self-taught programmer. Learning, building, repeating.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Things I build with
+
+- Swift & iOS, TypeScript, Scala, Python & Flask, Rust, R
+
+## Quick intro
+
+- 🌱 Learning Serbian and Czech
+- 📍 Based in San Jose, US
+
+## Off-screen
+
+- Loves electronics
+- Usually outside when the weather cooperates
